@@ -35,5 +35,5 @@ document.getElementById('limpar').addEventListener('click', function() {
         lista.removeChild(lista.firstChild);
     }
     
-    nomes.length = 0
+    nomes.length = 0;
 });
